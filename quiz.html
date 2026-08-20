@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head></head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+            * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: black;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 80%;
+            max-width: 900px;
+            min-height: 500px;
+
+            background-color: rgb(39, 38, 38);
+
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            justify-content: center;
+            color: white;
+        }
+h1{
+    color: bisque;
+    text-align:center;
+    margin-bottom: 30px;
+    justify-content: center;
+}
+h2{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#set{
+background-color:rgb(78, 109, 196);;
+color: black;
+padding:15px 30px;
+border-radius: 8px;
+font-size: medium;
+margin-top: 100px;
+border-color: black;
+cursor: pointer;
+font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+#next{
+display: none;
+ background-color: rgb(78, 109, 196);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin: 20px auto;
+    font-size: medium;
+}
+#restart{
+background-color: rgb(78, 109, 196);
+padding:15px 30px;
+border-radius: 8px;
+font-size: medium;
+margin-top: 100px;
+border-color: black;
+cursor: pointer;
+font-family:Arial, Helvetica, sans-serif;
+display: block;
+margin-left: 370px;
+}
+.option-btn{
+    display:block;
+    background-color:rgb(78, 109, 196);
+    padding:10px;
+    color:white;
+    border-radius: 8px;
+    cursor:pointer;
+    margin: 0 auto 20px auto;
+    width:50%;
+    border: 2px solid transparent;
+    transition: 0.3s;
+    font-size: medium;
+}
+.option-btn:hover{
+    border-color: rgb(137, 130, 228);
+    box-shadow: 0 0 10px rgb(137,130,228);
+}
+.option-btn.selected {
+    background: #7677dd;
+    border-color: #00bfff;
+    box-shadow: 0 0 15px #00bfff;
+    color: white;
+}
+    </style>
+</head>
+<body>
+<div class="container">
+<div class="quiz">
+<h1>Quiz App</h1><br>
+<h2>🎮Start the quiz</h2>
+<button id="set">Start</button>
+</div>
+<div class="start" style="display:none;">
+<h2 id="questions"></h2>
+<div id="options"></div>
+<button id="next">Next</button>
+</div>
+<div id="complete" style="display:none;">
+<p id="Scorecard">Score Card</p>
+<button id="restart">Restart</button>
+</div>
+</div>    
+</body>
+<script src="quiz.js">
+</script>
+</html>
